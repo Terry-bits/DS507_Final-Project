@@ -12,7 +12,7 @@ The analysis uses 30 high-volume food products from Walmart store CA_1 in the M5
 
 ## Data
 
-Download sales_train_validation.csv, calendar.csv, and sell_prices.csv from the Kaggle M5 Forecasting Accuracy competition.
+Download **sales_train_validation.csv, calendar.csv, and sell_prices.csv** from the Kaggle M5 Forecasting Accuracy competition.
 
 Place all three files in the same folder as M5_Complete_Refined.ipynb.
 
